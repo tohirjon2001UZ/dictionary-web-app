@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+/* Light mode (default) */
+body {
+  background: #ffffff;
+  color: #000000; /* matn qora */
+}
+
+/* Dark mode */
+body.dark {
+  background: #121212;
+  color: #ffffff !important; /* matn oq */
+}
